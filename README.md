@@ -16,9 +16,3 @@ Neste repositório, organizei minhas atividades de POO em uma sequência de 1 a 
 | 8 | [ExercicioPOO8](ExercicioPOO8/) | `Aluno` | Classe de modelo; não tem `main` |
 | 9 | [ExercicioPOO9](ExercicioPOO9/) | `Filme` | Classe de modelo; não tem `main` |
 | 10 | [ExercicioPOO10](ExercicioPOO10/) | `Celular` | Classe de modelo; não tem `main` |
-
-## Outras atividades
-
-- Na [AtividadeFatura](AtividadeFatura/), desenvolvi a classe `Fatura` e exemplos. Para executá-los, seleciono `Principal` ou `Teste2Principal`.
-- Na [AtividadeElevador](AtividadeElevador/), organizei as classes `Elevador` e `Principal`. Para executar, seleciono `Principal`.
-- No [desafioKata](desafioKata/), trabalhei no desafio do cofre. Para executá-lo, seleciono `Main`.
